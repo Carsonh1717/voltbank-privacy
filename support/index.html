@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoltBank Support</title>
+  <meta name="description" content="Clean, local-first iOS Bluetooth monitor for Xiaoxiang & JBD LiFePO4 batteries. Parallel bank totals, per-cell voltages, freeze alerts, and Lock Screen widgets." />
+  <style>
+    :root { --bg: #070d19; --card: #111a2e; --border: #1e2d4a; --ink: #f8fafc; --muted: #94a3b8; --blue: #3b82f6; --green: #10b981; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 64px 24px; }
+    .eyebrow { color: var(--green); font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 12px; }
+    h1 { font-size: clamp(32px, 6vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 16px; }
+    .lead { color: var(--muted); font-size: 18px; max-width: 620px; margin-bottom: 32px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin: 36px 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; }
+    .card h2 { font-size: 16px; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--muted); }
+    .support { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px; margin-top: 32px; }
+    a { color: #93c5fd; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="eyebrow">iOS 17+ · Bluetooth Low Energy · Zero Ads</p>
+    <h1>One Clean Gauge for Your Entire LiFePO4 Battery Bank.</h1>
+    <p class="lead">VoltBank replaces clunky OEM battery apps with a fast, local-first iOS dashboard for Xiaoxiang / JBD Smart BMS boards, the Bluetooth BMS used in many DIY and rebranded LiFePO4 packs.</p>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Combined Parallel Totals</h2>
+        <p>Monitor several batteries together with unified State of Charge, net amps, watts, and runtime remaining.</p>
+      </div>
+      <div class="card">
+        <h2>Cell Balance &amp; Freeze Alerts</h2>
+        <p>Inspect live millivolt spread across every cell and get alerted near freezing (34&deg;F) before cold charging damages packs.</p>
+      </div>
+      <div class="card">
+        <h2>Lock Screen Widgets</h2>
+        <p>Glance at your solar charge watts and battery percentage directly from your iPhone Lock Screen.</p>
+      </div>
+    </section>
+
+    <section class="support" id="support">
+      <h2>Support &amp; BMS Compatibility</h2>
+      <p style="color: var(--muted); margin-top: 8px;">
+        Single-battery monitoring is free with no account required. VoltBank works with batteries that use a Xiaoxiang / JBD Bluetooth BMS (the ones the Xiaoxiang app can read). Other brands' own Bluetooth modules may not be supported yet.
+      </p>
+      <p style="color: var(--muted); margin-top: 12px;">
+        Battery not showing up? Close the Xiaoxiang or other BMS apps first (most boards accept one Bluetooth connection at a time), then in VoltBank open <strong>Add BMS</strong> and turn on <strong>Show all nearby devices</strong>.
+      </p>
+      <p style="color: var(--muted); margin-top: 12px;">
+        Still stuck, or have a question about a purchase? Tap <strong>Copy BLE Debug Log for Support</strong> on the Add BMS screen and paste it into a support request:
+        <a href="https://github.com/Carsonh1717/voltbank-privacy/issues/new">open a support request</a>. Include your battery brand and model. Purchases and refunds are handled by Apple through <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 VoltBank</span>
+      <span><a href="../">Privacy Policy</a> &middot; <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a></span>
+    </footer>
+  </main>
+</body>
+</html>
