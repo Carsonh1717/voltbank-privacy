@@ -28,6 +28,6 @@ This privacy policy, terms page, and support page are hosted on GitHub Pages, wh
 Subscriptions and lifetime unlocks are processed directly by Apple via StoreKit 2. We never receive or store your payment information.
 
 ## Contact & Legal
-For support or privacy questions, open a request at [github.com/Carsonh1717/voltbank-privacy/issues](https://github.com/Carsonh1717/voltbank-privacy/issues/new).<!-- TODO: add dedicated support@yourdomain email when configured -->
+For support or privacy questions, email [recipez.support@gmail.com](mailto:recipez.support@gmail.com) or open a request at [github.com/Carsonh1717/voltbank-privacy/issues](https://github.com/Carsonh1717/voltbank-privacy/issues/new).
 
 See also: [Terms of Use (EULA)](./terms/) · [Support & BMS Compatibility](./support/)
