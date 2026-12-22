@@ -43,7 +43,7 @@
     </ul>
 
     <h2>3. Optional MOSFET Control Hazards &amp; Assumption of Risk</h2>
-    <p>VoltBank is read-only by default. If you choose to enable <strong>Advanced: MOSFET Control</strong> in Preferences, VoltBank can transmit standard JBD <code>0xE1</code> write commands to switch a compatible BMS's Charge or Discharge MOSFET on or off. Enabling and using MOSFET Control is strictly at your own risk. You acknowledge and accept the following hazards:</p>
+    <p>VoltBank is read-only by default. If you choose to enable <strong>Advanced: MOSFET Control</strong> in Preferences, VoltBank can transmit standard <code>0xE1</code> BMS write commands to switch a compatible BMS's Charge or Discharge MOSFET on or off. Enabling and using MOSFET Control is strictly at your own risk. You acknowledge and accept the following hazards:</p>
     <ul>
       <li><strong>Charging equipment damage:</strong> Switching off a Charge MOSFET while an active MPPT solar charge controller, alternator, or DC-DC charger is delivering current can cause a voltage spike that damages charging electronics. Pause or disconnect charging sources first.</li>
       <li><strong>Sudden power loss &amp; parallel bank overload:</strong> Switching off a Discharge MOSFET cuts battery output immediately, which may shut down critical loads (such as bilge pumps, heaters, inverters, refrigeration, or medical equipment). In a parallel battery bank, remaining batteries may exceed their continuous discharge rating and shut down the entire bank.</li>
@@ -53,7 +53,7 @@
     </ul>
 
     <h2>4. Third-Party Hardware &amp; Non-Affiliation</h2>
-    <p>VoltBank is an independent application and is not affiliated with, endorsed by, or sponsored by Shenzhen Jiabaida (JBD), the Xiaoxiang app, or any battery or BMS manufacturer. All third-party product names and trademarks are the property of their respective owners and are used solely to describe technical compatibility. Standard JBD Bluetooth modules operate without Bluetooth PIN pairing; VoltBank does not add hardware-level access control to your BMS.</p>
+    <p>VoltBank is an independent utility and is not affiliated with, endorsed by, or sponsored by any battery or BMS manufacturer. Standard open GATT 0xFF00 Bluetooth BMS modules operate without Bluetooth PIN pairing; VoltBank does not add hardware-level access control to your BMS.</p>
 
     <h2>5. Purchases, Subscriptions &amp; Refunds</h2>
     <p>Optional VoltBank Pro features are offered as an auto-renewable annual subscription (with a 1-week free trial for eligible Apple IDs) or a one-time Lifetime unlock, processed exclusively by Apple through StoreKit 2. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period in iPhone Settings &rarr; [your name] &rarr; Subscriptions. Purchasing Lifetime does not automatically cancel an active annual subscription; you must cancel the subscription in your Apple ID settings to stop future renewals. All billing and refund requests are handled by Apple at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>

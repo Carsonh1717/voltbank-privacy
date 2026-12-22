@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>VoltBank Support</title>
-  <meta name="description" content="Clean, offline iOS Bluetooth monitor for Xiaoxiang & JBD LiFePO4 batteries. Parallel bank totals, per-cell voltages, near-freezing alerts, and Lock Screen widgets." />
+  <meta name="description" content="Clean, offline iOS Bluetooth monitor for standard GATT 0xFF00 LiFePO4 Smart BMS batteries. Parallel bank totals, per-cell voltages, near-freezing alerts, and Lock Screen widgets." />
   <style>
     :root { --bg: #000000; --card: #17171a; --border: rgba(255,255,255,0.08); --ink: #f8fafc; --muted: #a1a1aa; --blue: #60a5fa; --green: #30d158; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -28,7 +28,7 @@
   <main class="wrap">
     <p class="eyebrow">iOS 17+ &middot; Bluetooth Low Energy &middot; Zero Ads</p>
     <h1>One Clean Gauge for Your Entire LiFePO4 Battery Bank.</h1>
-    <p class="lead">VoltBank is a clean alternative iOS dashboard for Xiaoxiang / JBD Smart BMS boards, the Bluetooth BMS used in many DIY and rebranded LiFePO4 packs.</p>
+    <p class="lead">VoltBank is a clean, offline iOS dashboard for standard Bluetooth Low Energy (GATT 0xFF00) LiFePO4 Smart BMS boards used in DIY, RV, marine, and off-grid solar packs.</p>
 
     <section class="grid">
       <div class="card">
@@ -48,10 +48,10 @@
     <section class="support" id="support">
       <h2>Support &amp; BMS Compatibility</h2>
       <p style="color: var(--muted); margin-top: 8px;">
-        Single-battery monitoring is free with no account required. VoltBank works with batteries that use a Xiaoxiang / JBD Bluetooth BMS (the ones the Xiaoxiang app can read). Other brands' own Bluetooth modules may not be supported yet.
+        Single-battery monitoring is free with no account required. VoltBank works with LiFePO4 batteries that expose the standard open BLE Smart BMS GATT service (<code>0xFF00</code>, notify <code>0xFF01</code>, write <code>0xFF02</code>). Proprietary Bluetooth modules that use other protocols are not supported.
       </p>
       <p style="color: var(--muted); margin-top: 12px;">
-        Battery not showing up? Close the Xiaoxiang or other BMS apps first (most boards accept one Bluetooth connection at a time), then in VoltBank open <strong>Add BMS</strong> and turn on <strong>Show all nearby devices</strong>.
+        Battery not showing up? Close any other battery monitoring app first (most BMS boards accept one Bluetooth connection at a time), then in VoltBank open <strong>Add BMS</strong> and turn on <strong>Show all nearby devices</strong>.
       </p>
       <p style="color: var(--muted); margin-top: 12px;">
         Using Pro near-freezing or cell-drift notifications? Allow notifications in <strong>iPhone Settings &gt; VoltBank</strong> and keep VoltBank open in the background (don't swipe it closed from the iOS App Switcher). <strong>Note:</strong> iOS may suspend background apps at any time and alerts are not guaranteed; VoltBank is an informational monitor, not a primary safety device.
@@ -63,7 +63,7 @@
     </section>
 
     <p class="disclaimer">
-      VoltBank is an independent app and is not affiliated with, endorsed by, or sponsored by Shenzhen Jiabaida (JBD), the Xiaoxiang app, or any battery manufacturer. All trademarks belong to their owners. VoltBank is an informational utility and not a primary safety, marine-safety, or life-support device.
+      VoltBank is an independent utility and is not affiliated with, endorsed by, or sponsored by any battery or BMS manufacturer. VoltBank is an informational monitor and not a primary safety, marine-safety, or life-support device.
     </p>
 
     <footer>
